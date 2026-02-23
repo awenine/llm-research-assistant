@@ -36,4 +36,4 @@ def ingest_document(file_path):
 
 if __name__ == "__main__":
     # Replace with your actual PDF filename
-    ingest_document("documents/ChristopherOwenResume-2026-02-07.pdf")
+    ingest_document("documents/resume.pdf")
