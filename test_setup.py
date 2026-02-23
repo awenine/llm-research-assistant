@@ -3,6 +3,7 @@ from dotenv import load_dotenv
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_chroma import Chroma
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
+from langchain.messages import SystemMessage, HumanMessage
 
 load_dotenv()
 
@@ -10,7 +11,14 @@ def test_connection():
     try:
         # Test 1: LLM Connection
         llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash")
+        # messages = [
+        #     SystemMessage("You are an old fisherman"),
+        #     HumanMessage("Pay me a compliment"),
+        #     # AIMessage("Cherry blossoms bloom...")
+        # ]
         response = llm.invoke("Say 'System Online'")
+        # response = llm.invoke("whats your favourite colour?")
+        # response = llm.invoke(messages)
         print(f"LLM Status: {response.content}")
 
         # Test 2: Vector DB Connection
