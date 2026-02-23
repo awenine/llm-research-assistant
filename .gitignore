@@ -1,2 +1,4 @@
 .vscode
 chroma_data
+.venv
+.env
